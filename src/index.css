@@ -1,0 +1,198 @@
+/* 1. Define custom font faces */
+@font-face {
+  font-family: "Alexandria";
+  src: url("/font/Alexandria-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("/font/Alexandria-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("/font/Alexandria-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("/font/Alexandria-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("/font/Alexandria-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("/font/Alexandria-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("/font/Alexandria-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("/font/Alexandria-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("/font/Alexandria-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 2. Import Tailwind after font definitions */
+@import "tailwindcss";
+
+/* 3. Base layer styles */
+@layer base {
+  :root {
+    font-family: "Alexandria", sans-serif;
+  }
+
+  html {
+    font-family: "Alexandria", sans-serif;
+  }
+
+  body {
+    font-family: "Alexandria", sans-serif;
+    @apply bg-slate-50 text-slate-900 antialiased;
+    transition: background-color 0.3s ease;
+  }
+
+  /* Specific Logic for Arabic */
+  :lang(ar) {
+    font-family: "Alexandria", sans-serif !important;
+  }
+
+  [dir="rtl"] {
+    font-family: "Alexandria", sans-serif;
+    line-height: 1.8; /* Extra breathing room for Arabic script */
+    letter-spacing: -0.01em; /* Adjust for Arabic script */
+  }
+
+  /* Force all text elements to use Alexandria */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  span,
+  a,
+  li,
+  td,
+  th,
+  button,
+  input,
+  select,
+  textarea,
+  label,
+  div,
+  section,
+  article,
+  nav,
+  header,
+  footer,
+  main {
+    font-family: "Alexandria", sans-serif !important;
+  }
+
+  /* Optimize Arabic text rendering */
+  [dir="rtl"] * {
+    text-align: right;
+  }
+
+  /* Improve form elements in RTL */
+  [dir="rtl"] input,
+  [dir="rtl"] textarea,
+  [dir="rtl"] select {
+    text-align: right;
+  }
+
+  /* Better Arabic number rendering */
+  [lang="ar"] .numbers {
+    font-feature-settings: "tnum" 1;
+  }
+}
+
+/* 4. Utilities */
+.font-alexandria {
+  font-family: "Alexandria", sans-serif;
+}
+
+/* 5. Font weight utility classes */
+.font-thin {
+  font-weight: 100 !important;
+}
+.font-extralight {
+  font-weight: 200 !important;
+}
+.font-light {
+  font-weight: 300 !important;
+}
+.font-normal {
+  font-weight: 400 !important;
+}
+.font-medium {
+  font-weight: 500 !important;
+}
+.font-semibold {
+  font-weight: 600 !important;
+}
+.font-bold {
+  font-weight: 700 !important;
+}
+.font-extrabold {
+  font-weight: 800 !important;
+}
+.font-black {
+  font-weight: 900 !important;
+}
+
+/* 6. Custom font optimization */
+.optimize-arabic {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 7. Ensure proper fallback for missing weights */
+.font-sans {
+  font-family:
+    "Alexandria",
+    system-ui,
+    -apple-system,
+    sans-serif;
+}

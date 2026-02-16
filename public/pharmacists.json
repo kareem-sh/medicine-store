@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name_en": "Dr. Sarah Ahmed",
+    "name_ar": "د. سارة أحمد",
+    "specialty_en": "Clinical Pharmacist",
+    "specialty_ar": "صيدلانية إكلينيكية",
+    "bio_en": "Expert in pediatric medications and chronic disease management with over 10 years of clinical experience.",
+    "bio_ar": "خبيرة في أدوية الأطفال وإدارة الأمراض المزمنة مع أكثر من 10 سنوات من الخبرة الإكلينيكية.",
+    "phone": "963954961608",
+    "image": "images/FDoctor1.jpg"
+  },
+  {
+    "id": 2,
+    "name_en": "Dr. Mohamed Hamza",
+    "name_ar": "د. محمد حمزة",
+    "specialty_en": "Pharmacotherapy Specialist",
+    "specialty_ar": "أخصائي العلاج الدوائي",
+    "bio_en": "Specializes in complex medication therapy management and geriatric care to ensure patient safety.",
+    "bio_ar": "متخصص في إدارة العلاج الدوائي المعقد ورعاية كبار السن لضمان سلامة المرضى.",
+    "phone": "963954961608",
+    "image": "images/MDoctor1.jpg"
+  },
+  {
+    "id": 3,
+    "name_en": "Dr. Layla Hassan",
+    "name_ar": "د. ليلى حسن",
+    "specialty_en": "Nutrition & Supplements Expert",
+    "specialty_ar": "خبير التغذية والمكملات",
+    "bio_en": "Certified consultant for sports nutrition and holistic wellness supplements for a healthier lifestyle.",
+    "bio_ar": "استشارية معتمدة للتغذية الرياضية ومكملات الصحة الشاملة لنمط حياة أكثر صحة.",
+    "phone": "963954961608",
+    "image": "images/FDoctor2.jpg"
+  },
+  {
+    "id": 4,
+    "name_en": "Dr. Omar Khaled",
+    "name_ar": "د. عمر خالد",
+    "specialty_en": "Dermatological Pharmacist",
+    "specialty_ar": "صيدلي متخصص في الجلدية",
+    "bio_en": "Dedicated to skin-care formulations and treating common dermatological conditions with topical therapies.",
+    "bio_ar": "مكرس لتركيبات العناية بالبشرة وعلاج الحالات الجلدية الشائعة باستخدام العلاجات الموضعية.",
+    "phone": "963954961608",
+    "image": "images/MDoctor2.jpg"
+  }
+]
